@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+title: "Red cards as natural node removals: passing-network centrality and the cost of a sending-off"
+authors:
+  - family-names: Wish
+    given-names: Michael
+    affiliation: Independent researcher
+date-released: 2026-12-17
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/mike8685/red-card-networks"
+keywords:
+  - network science
+  - passing networks
+  - node removal
+  - centrality
+  - soccer
+  - red cards
+references:
+  - type: article
+    authors:
+      - family-names: Pappalardo
+        given-names: Luca
+      - family-names: Cintia
+        given-names: Paolo
+      - family-names: Rossi
+        given-names: Alessio
+    title: "A public data set of spatio-temporal match events in soccer competitions"
+    journal: "Scientific Data"
+    volume: 6
+    year: 2019
+    doi: "10.1038/s41597-019-0247-7"

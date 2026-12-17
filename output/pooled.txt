@@ -1,0 +1,16 @@
+pooled sample: 427 sendings-off (199 Wyscout 2017/18, 228 StatsBomb 2015/16), 164 team-seasons
+  mean attack_change: -0.440
+  mean defence_change: +0.568
+  mean net_change: -1.008
+  mean passes_change_pct: -0.352
+
+coefficients per 1 SD, 95% CI, errors clustered by team-season
+attack_change      hub +0.051 [-0.025,+0.126] p=0.187 | star +0.040 [-0.091,+0.170] p=0.549
+defence_change     hub -0.008 [-0.117,+0.101] p=0.884 | star -0.102 [-0.271,+0.067] p=0.236
+net_change         hub +0.059 [-0.071,+0.189] p=0.374 | star +0.142 [-0.074,+0.358] p=0.198
+shots_change       hub -0.239 [-0.719,+0.242] p=0.331 | star +0.380 [-0.230,+0.991] p=0.222
+passes_change_pct  hub -0.009 [-0.032,+0.014] p=0.440 | star -0.015 [-0.047,+0.016] p=0.340
+
+hub x dataset (attack): +0.044 p=0.525  (difference between the two seasons)
+
+average net loss -1.008 npxG/90; hub 95% CI per SD [-0.071,+0.189] = -7% to +19% of the average loss

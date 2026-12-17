@@ -1,0 +1,60 @@
+first sendings-off: 305; outfield: 292; >=10 min left: 212; analysis sample: 199
+
+Average effect of a sending-off (minutes-weighted): {'attack_change': -0.487, 'defence_change': 0.595, 'net_change': -1.082, 'shots_change': -3.746, 'passes_change_pct': -0.366}
+expected npxG for/90 at 11v11: 1.125  after the card: 0.638
+hub vs star correlation in sample: -0.444  hub vs flow: 0.556
+
+=== Head-to-head: hub and star in the same model (coef per 1 SD) ===
+attack_change      hub +0.112 [+0.016,+0.208] p=0.022 | star -0.002 [-0.112,+0.109] p=0.977 | R2=0.099
+defence_change     hub +0.087 [-0.075,+0.249] p=0.292 | star -0.116 [-0.341,+0.108] p=0.310 | R2=0.039
+net_change         hub +0.025 [-0.173,+0.223] p=0.805 | star +0.115 [-0.136,+0.365] p=0.371 | R2=0.060
+shots_change       hub +0.301 [-0.400,+1.003] p=0.400 | star +0.352 [-0.485,+1.189] p=0.409 | R2=0.129
+passes_change_pct  hub -0.001 [-0.040,+0.039] p=0.969 | star -0.036 [-0.079,+0.007] p=0.105 | R2=0.319
+
+=== One measure at a time (attack_change / net_change / passes_change_pct) ===
+hub              | attack +0.112 (p=0.011) | net_ch +0.002 (p=0.984) | passes +0.006 (p=0.729)
+flow             | attack +0.059 (p=0.260) | net_ch -0.248 (p=0.018) | passes -0.017 (p=0.352)
+star             | attack -0.029 (p=0.577) | net_ch +0.108 (p=0.357) | passes -0.035 (p=0.088)
+x_pass_share_z   | attack +0.138 (p=0.004) | net_ch -0.013 (p=0.899) | passes +0.013 (p=0.540)
+x_betweenness_z  | attack +0.110 (p=0.013) | net_ch +0.032 (p=0.755) | passes +0.002 (p=0.903)
+x_pagerank_z     | attack +0.084 (p=0.056) | net_ch -0.010 (p=0.901) | passes +0.004 (p=0.815)
+x_npxg90         | attack -0.079 (p=0.290) | net_ch -0.096 (p=0.539) | passes -0.047 (p=0.121)
+x_playerank      | attack -0.002 (p=0.959) | net_ch +0.148 (p=0.068) | passes -0.020 (p=0.276)
+
+=== Thirds of the sample (minutes-weighted mean change) ===
+hub   low   n= 67 attack -0.529 defence +0.460 net -0.989 passes -35.1%
+hub   mid   n= 66 attack -0.556 defence +0.698 net -1.253 passes -39.6%
+hub   high  n= 66 attack -0.373 defence +0.644 net -1.016 passes -35.3%
+star  low   n= 67 attack -0.476 defence +0.579 net -1.055 passes -36.0%
+star  mid   n= 66 attack -0.419 defence +0.510 net -0.928 passes -34.4%
+star  high  n= 66 attack -0.557 defence +0.685 net -1.242 passes -39.1%
+
+=== Checks ===
+permutation p (hub, attack_change): 0.0100
+permutation p (hub, passes_change_pct): 0.9770
+placebo team-mate hub -> attack_change: +0.022 p=0.638 (n=186)
+placebo team-mate hub -> passes_change_pct: +0.018 p=0.270 (n=186)
+card between min 15 and 80     n=168 attack: hub +0.152 (p=0.008) star -0.010 (p=0.872) | passes: hub -0.001 (p=0.952)
+only one sending-off in match  n=175 attack: hub +0.111 (p=0.041) star -0.031 (p=0.619) | passes: hub -0.004 (p=0.868)
+no penalty at the card         n=182 attack: hub +0.112 (p=0.041) star -0.005 (p=0.937) | passes: hub -0.007 (p=0.735)
+straight reds only             n=101 attack: hub +0.024 (p=0.688) star -0.046 (p=0.541) | passes: hub -0.012 (p=0.708)
+second yellows only            n= 98 attack: hub +0.252 (p=0.006) star +0.086 (p=0.226) | passes: hub +0.013 (p=0.612)
+>=20 min left                  n=158 attack: hub +0.125 (p=0.013) star +0.004 (p=0.942) | passes: hub +0.002 (p=0.937)
+starters only                  n=190 attack: hub +0.114 (p=0.021) star +0.005 (p=0.924) | passes: hub -0.002 (p=0.915)
+incl. goalkeepers n=199: hub +0.112 (p=0.022)
+unweighted OLS: hub +0.109 (p=0.040) star -0.014 (p=0.788)
+same-match centrality (card after min 20, n=175) -> attack_change: +0.018 (p=0.747)
+same-match centrality (card after min 20, n=175) -> passes_change_pct: +0.005 (p=0.766)
+season vs same-match hub correlation: 0.506
+hub slope by position (attack): {'hub': 0.074, 'hub:C(role)[T.Forward]': 0.054, 'hub:C(role)[T.Midfielder]': 0.06}
+
+High-hub sendings-off with >=25 min left: 48; team did better than expected after: 8
+Low-hub equivalents: 53; did better: 4
+  Z. Kuzmanovi\u0107 (M\u00e1laga) | M\u00e1laga - Athletic Club, 3 - 3 | min 53 | net +2.41 npxG/90
+  K. Walker (Manchester City) | Manchester City - Everton, 1 - 1 | min 44 | net +0.76 npxG/90
+  Adri\u00e1n (M\u00e1laga) | M\u00e1laga - Real Betis, 0 - 2 | min 61 | net +0.66 npxG/90
+  Sergi Roberto (Barcelona) | Barcelona - Real Madrid, 2 - 2 | min 45 | net +0.65 npxG/90
+  D. De Rossi (Roma) | Genoa - Roma, 1 - 1 | min 67 | net +0.52 npxG/90
+  L. Deaux (Guingamp) | Guingamp - Angers SCO, 1 - 1 | min 61 | net +0.49 npxG/90
+  W. Ndidi (Leicester City) | Leicester City - Crystal Palace, 0 - 3 | min 61 | net +0.16 npxG/90
+  Daniel Carvajal (Real Madrid) | Real Madrid - Barcelona, 0 - 3 | min 63 | net +0.11 npxG/90

@@ -1,0 +1,66 @@
+sendings-off: 427 (statsbomb 228, wyscout 199); card clock check: median |card time - recorded card| = 20.8 s over 427 matched cards
+with >= 30 pre-card and >= 15 post-card passes: 401
+
+A. Simulated deletion vs what happened (minutes-weighted means of change vs the pre-card network):
+  pass rate                static predicts -18.7%   real -33.6%
+  global efficiency        static predicts -2.8%   real -28.0%
+  efficiency, volume removed static predicts +19.6%   real +12.3%
+  algebraic connectivity   static predicts -2.5%   real -4.6%
+
+Does the static prediction rank the dismissals by real damage? (slope of real change on predicted change; 1 = static model right, 0 = no information)
+  pass rate      slope -0.15  95% CI [-0.56, +0.27]  p=0.489
+  efficiency     slope -0.29  95% CI [-0.64, +0.05]  p=0.095
+  efficiency, volume removed slope -0.99  95% CI [-1.62, -0.36]  p=0.002
+  connectivity   slope +0.28  95% CI [+0.17, +0.39]  p=0.000
+
+Same question without the shared denominator: log(real post) on log(static prediction), controlling log(pre). 1 = static model right, 0 = no information beyond the pre-card network:
+  pass rate                    -0.27  95% CI [-0.69, +0.15]  p=0.210  (n=401)
+  efficiency                   -0.30  95% CI [-0.67, +0.08]  p=0.120  (n=401)
+  efficiency, volume removed   -0.51  95% CI [-0.87, -0.14]  p=0.007  (n=401)
+  connectivity                 +0.18  95% CI [-0.14, +0.50]  p=0.265  (n=398)
+
+Does the static prediction forecast the real cost in chances? (per 1 SD of predicted damage; damage = minus change)
+  predicted pass-rate loss     -> net_change     +0.141  [-0.017, +0.298]  p=0.081
+  predicted pass-rate loss     -> attack_change  +0.017  [-0.060, +0.094]  p=0.665
+  predicted efficiency loss    -> net_change     +0.120  [-0.018, +0.258]  p=0.088
+  predicted efficiency loss    -> attack_change  +0.016  [-0.051, +0.084]  p=0.635
+  predicted shape-efficiency loss -> net_change     -0.060  [-0.209, +0.089]  p=0.429
+  predicted shape-efficiency loss -> attack_change  -0.011  [-0.118, +0.097]  p=0.847
+  predicted connectivity loss  -> net_change     +0.041  [-0.142, +0.224]  p=0.662
+  predicted connectivity loss  -> attack_change  -0.052  [-0.161, +0.056]  p=0.344
+
+Per 1 SD of the hub score (pooled):
+  static-predicted pass-rate change    -0.026  [-0.034, -0.018]  p=1.24e-09
+  real pass-rate change                -0.016  [-0.041, +0.008]  p=0.195
+  static-predicted efficiency change   -0.025  [-0.034, -0.015]  p=2.42e-07
+  real efficiency change               -0.022  [-0.051, +0.008]  p=0.148
+  static-predicted shape-efficiency change +0.008  [+0.003, +0.012]  p=0.000568
+  real shape-efficiency change         -0.008  [-0.039, +0.022]  p=0.594
+
+Pooled headline models (per 1 SD, 95% CI, clustered by team-season):
+  attack_change      hub +0.041 [-0.024,+0.106] p=0.218 | star +0.017 [-0.119,+0.154] p=0.802  (n=401)
+  defence_change     hub -0.019 [-0.131,+0.094] p=0.741 | star -0.142 [-0.321,+0.037] p=0.120  (n=401)
+  net_change         hub +0.060 [-0.072,+0.192] p=0.372 | star +0.159 [-0.069,+0.388] p=0.172  (n=401)
+  passes_change_pct  hub -0.009 [-0.033,+0.015] p=0.463 | star -0.010 [-0.041,+0.022] p=0.549  (n=401)
+
+B. Equivalence tests (TOST, alpha 0.05, so 90% CIs), pooled, per 1 SD of the hub score.
+   Harm = a more central player's removal costing MORE (negative net/attack change, larger pass-rate drop).
+  net_change: hub +0.060 (se 0.067), 90% CI [-0.051, +0.171]
+     equivalent to zero within +/-0.171 = +/-18% of the average net loss (-0.97 npxG/90)
+     one-sided: rules out harm larger than 0.051 per SD = 5% of the average loss
+     bound +/-10% of the average loss (0.097): not shown
+     bound +/-15% of the average loss (0.146): not shown
+     bound +/-20% of the average loss (0.195): equivalent
+     bound +/-25% of the average loss (0.243): equivalent
+  attack_change: hub +0.041 (se 0.033), 90% CI [-0.014, +0.096]
+     equivalent to zero within +/-0.096 = +/-10% of the average net loss (-0.97 npxG/90)
+     one-sided: rules out harm larger than 0.014 per SD = 1% of the average loss
+     bound +/-10% of the average loss (0.097): equivalent
+     bound +/-15% of the average loss (0.146): equivalent
+     bound +/-20% of the average loss (0.195): equivalent
+     bound +/-25% of the average loss (0.243): equivalent
+
+  Static-model bound: deleting a player 1 SD more central should cut the pass rate by -0.026 more (-2.6% points). Real effect -0.016, 90% CI [-0.037, +0.004].
+     reject an effect at least 100% of the static prediction (-0.026)? no (one-sided, alpha 0.05)
+     reject an effect at least 50% of the static prediction (-0.013)? no (one-sided, alpha 0.05)
+     reject an effect at least 25% of the static prediction (-0.006)? no (one-sided, alpha 0.05)

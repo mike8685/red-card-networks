@@ -1,0 +1,70 @@
+team-matches with a hub: 2962; windows: 25184
+mean hub receipt share 0.127; mean press share on hub 0.213; mean fail share into hub 0.114; mean pressure-target share 0.109
+
+A. Coverage in window w -> next window (per 1 SD of coverage, within team-match):
+  hub share of receipts (w+1)                    -0.0002  (se 0.0005, p=0.771, n=21754)
+  2nd+3rd connectors' share (w+1)                -0.0009  (se 0.0008, p=0.260, n=21754)
+  receipt concentration HHI (w+1)                -0.0001  (se 0.0003, p=0.727, n=21754)
+  team completed passes (w+1)                    -0.0440  (se 0.0827, p=0.594, n=21756)
+  team shots (w+1)                               -0.0044  (se 0.0105, p=0.678, n=21756)
+  team npxG (w+1)                                +0.0016  (se 0.0017, p=0.343, n=21756)
+
+B. Same, coverage = share of opponent pressures aimed at the hub:
+  hub share (w+1) [target measure]               -0.0005  (se 0.0005, p=0.334, n=22216)
+  team npxG (w+1) [target measure]               +0.0030  (se 0.0015, p=0.050, n=22219)
+
+C. Placebo: the same treatment aimed at the 5th-ranked connector:
+  5th connector share (w+1) on his own coverage  +0.0009  (se 0.0006, p=0.126, n=20570)
+  team npxG (w+1) on 5th connector coverage      -0.0007  (se 0.0020, p=0.723, n=20571)
+
+D. Robustness (hub share and npxG, w+1):
+  hub share, minutes 10-80 only                  +0.0003  (se 0.0006, p=0.664, n=17923)
+  npxG, minutes 10-80 only                       +0.0037  (se 0.0018, p=0.042, n=17924)
+  hub share, level score only                    +0.0001  (se 0.0009, p=0.952, n=10341)
+  npxG, level score only                         -0.0006  (se 0.0023, p=0.781, n=10342)
+  hub share, hub has >= 8 touches in w           -0.0005  (se 0.0006, p=0.443, n=19301)
+  same window: npxG on coverage (contemporaneous) -0.0020  (se 0.0017, p=0.225, n=24531)
+
+F. Components, same window vs next window (per 1 SD; same-window share effects are partly mechanical):
+  pressure on hub's touches: hub_share (same window)         -0.0016  (se 0.0006, p=0.004)
+  pressure on hub's touches: next2_share (same window)       -0.0007  (se 0.0007, p=0.312)
+  pressure on hub's touches: npxg (same window)              +0.0016  (se 0.0015, p=0.280)
+  pressure on hub's touches: shots (same window)             +0.0010  (se 0.0091, p=0.912)
+  pressure on hub's touches: hub_share (next window)         -0.0008  (se 0.0005, p=0.111)
+  pressure on hub's touches: npxg (next window)              +0.0028  (se 0.0015, p=0.068)
+  failed passes into hub: hub_share (same window)            -0.0199  (se 0.0006, p=0.000)
+  failed passes into hub: next2_share (same window)          +0.0036  (se 0.0009, p=0.000)
+  failed passes into hub: npxg (same window)                 -0.0045  (se 0.0014, p=0.001)
+  failed passes into hub: shots (same window)                -0.0258  (se 0.0095, p=0.006)
+  failed passes into hub: hub_share (next window)            +0.0007  (se 0.0005, p=0.130)
+  failed passes into hub: npxg (next window)                 -0.0008  (se 0.0014, p=0.552)
+
+Scale: 1 SD more coverage moves the hub's next-window share by -0.02 points (-0.1% of his mean 0.127); team npxG by +0.0016 per window (+1.4% of the mean 0.116).
+
+E. Between matches: opponents that habitually aim their pressure at the hub (style from their other matches, net of what each hub usually attracts). Team-matches: 2883. Per 1 SD of opponent style:
+  first stage: pressure share on hub, vs his norm +0.0018  (se 0.0007, p=0.011)
+  hub's touches under pressure (share)           +0.0003  (se 0.0035, p=0.923)
+  passes into hub that fail (share)              -0.0032  (se 0.0024, p=0.180)
+  hub receipt share, vs his norm                 +0.0025  (se 0.0007, p=0.000)
+  2nd+3rd connectors' share, vs norm             +0.0016  (se 0.0010, p=0.106)
+  team npxG/90, vs expectation                   -0.0026  (se 0.0116, p=0.820)
+  means: hub share 0.128, npxG/90 1.05, pressure share on hub 0.111
+
+Step 3: team rerouting propensity (sign flipped: higher = moves the ball away from a covered hub more).
+  teams' raw slopes: sd 0.0045, mean se 0.0052; between-team signal variance tau2 = 1.00e-12 (reroute), 2.40e-05 (npxG fragility)
+  net loss ~ rerouting  (n=228)
+      reroute_z              -0.109  (se 0.100, p=0.272)
+  net loss ~ hub x rerouting  (n=228)
+      hub_z                  +0.107  (se 0.097, p=0.271)
+      reroute_z              -0.106  (se 0.091, p=0.242)
+      hub_z:reroute_z        +0.144  (se 0.085, p=0.090)
+  attack ~ hub x rerouting  (n=228)
+      hub_z                  +0.012  (se 0.062, p=0.845)
+      reroute_z              +0.036  (se 0.053, p=0.497)
+      hub_z:reroute_z        +0.042  (se 0.042, p=0.320)
+  net loss ~ npxG fragility  (n=228)
+      fragile_z              +0.036  (se 0.083, p=0.670)
+  net loss ~ hub x fragility  (n=228)
+      hub_z                  +0.097  (se 0.099, p=0.327)
+      fragile_z              +0.051  (se 0.084, p=0.546)
+      hub_z:fragile_z        +0.188  (se 0.087, p=0.030)

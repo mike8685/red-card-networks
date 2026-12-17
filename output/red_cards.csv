@@ -1,0 +1,341 @@
+competition,matchId,teamId,playerId,player,role,kind,minute,in_events,in_sheet
+England,2499721,1610,3350,F\u00e0bregas,Midfielder,second_yellow,80.6,True,True
+England,2499721,1610,7887,G. Cahill,Defender,red,13.0,True,True
+England,2499725,1613,7967,J. Shelvey,Midfielder,red,47.9,True,True
+England,2499730,1627,8686,H. Robson-Kanu,Forward,red,82.6,True,True
+England,2499734,1625,8277,K. Walker,Defender,second_yellow,44.1,True,True
+England,2499734,1623,8143,M. Schneiderlin,Midfielder,second_yellow,87.7,True,True
+England,2499739,1625,11066,R. Sterling,Forward,second_yellow,98.6,True,True
+England,2499747,1644,21160,M. Britos,Defender,red,23.6,True,True
+England,2499754,1612,25747,S. Man\u00e9,Forward,red,36.3,True,True
+England,2499760,1610,7892,David Luiz,Defender,red,86.8,True,True
+England,2499778,1624,25785,S. Aurier,Defender,second_yellow,69.0,True,True
+England,2499790,1633,7970,A. Carroll,Forward,second_yellow,26.4,True,True
+England,2499800,1623,25706,I. Gueye,Midfielder,second_yellow,67.9,True,True
+England,2499811,1651,8242,S. Duffy,Defender,second_yellow,78.5,True,False
+England,2499821,1673,15215,C. Schindler,Defender,second_yellow,56.7,True,True
+England,2499829,1659,9279,S. Francis,Defender,red,47.7,True,True
+England,2499841,1673,173,R. van La Parra,Midfielder,red,95.2,True,True
+England,2499860,1611,7936,P. Pogba,Midfielder,red,73.1,True,True
+England,2499867,1624,257762,D. S\u00e1nchez,Defender,red,51.2,True,True
+England,2499869,1644,189821,M. Zeegelaar,Defender,red,38.8,True,True
+England,2499883,1644,7929,T. Cleverley,Midfielder,second_yellow,86.4,True,True
+England,2499885,1613,7967,J. Shelvey,Midfielder,second_yellow,94.0,True,True
+England,2499894,1631,265366,W. Ndidi,Midfielder,second_yellow,61.1,True,True
+England,2499897,1673,8897,J. Hogg,Midfielder,second_yellow,60.8,True,True
+England,2499897,1644,8903,T. Deeney,Forward,red,32.6,True,True
+England,2499903,1631,217078,D. Amartey,Midfielder,second_yellow,72.7,True,True
+England,2499940,1631,350976,B. Chilwell,Defender,second_yellow,67.5,True,True
+England,2499977,1610,28291,T. Bakayoko,Midfielder,second_yellow,29.0,True,True
+England,2500000,1623,77546,A. Williams,Defender,red,85.8,True,True
+England,2500012,1651,25950,A. Knockaert,Midfielder,red,79.7,True,True
+England,2500013,10531,25571,J. Ayew,Forward,red,9.2,True,True
+England,2500022,1609,413002,K. Mavropanos,Defender,red,14.5,True,True
+England,2500025,1639,7961,C. Adam,Midfielder,red,29.7,True,True
+England,2500030,1631,265366,W. Ndidi,Midfielder,second_yellow,86.2,True,True
+England,2500036,1633,14703,M. Arnautovi\u0107,Forward,red,32.2,True,True
+England,2500037,1644,20505,S. Okaka,Forward,second_yellow,90.4,True,False
+England,2500040,1609,120339,Mohamed Elneny,Midfielder,red,93.8,True,True
+England,2500040,1619,8136,J. Stephens,Defender,red,92.0,True,True
+England,2500041,1651,466,D. Pr\u00f6pper,Midfielder,red,73.1,True,True
+England,2500070,1631,8013,M. Albrighton,Midfielder,red,55.7,True,True
+England,2500083,1619,703,M. Yoshida,Defender,second_yellow,84.2,True,True
+European_Championship,1694391,8731,20555,L. Cana,Defender,second_yellow,35.7,True,True
+European_Championship,1694420,9109,49859,A. Dragovi\u0107,Defender,second_yellow,65.3,True,True
+European_Championship,1694429,8274,8242,S. Duffy,Defender,red,65.3,True,True
+France,2500704,3776,134496,M. Maignan,Goalkeeper,red,61.9,True,True
+France,2500707,3766,3803,Sergi Darder,Midfielder,second_yellow,35.4,True,True
+France,2500708,3771,86338,L. Ocampos,Forward,red,93.1,True,True
+France,2500712,3767,21383,M. Verratti,Midfielder,second_yellow,68.7,True,True
+France,2500715,3770,364772,C. Awaziem,Defender,red,33.6,True,True
+France,2500725,3774,25562,M. Amalfitano,Midfielder,sheet_only,70,False,True
+France,2500726,3783,215281,A. Mbengue,Defender,red,78.1,True,True
+France,2500727,3776,257750,Thiago Maia,Midfielder,second_yellow,31.0,True,True
+France,2500730,3777,8268,B. Assou-Ekotto,Defender,red,54.9,True,True
+France,2500731,3787,14945,G. Sio,Forward,red,83.2,True,True
+France,2500733,3782,25650,V. Pajot,Midfielder,red,46.4,True,True
+France,2500733,3799,275032,E. Crivelli,Forward,red,82.6,True,True
+France,2500734,3779,26498,K. Lala,Defender,second_yellow,77.0,True,True
+France,2500745,3795,112377,O. Vizcarrondo,Defender,second_yellow,94.9,True,True
+France,2500751,3795,25990,M. Deplagne,Defender,second_yellow,66.0,True,True
+France,2500754,3782,21550,Gabriel Silva,Defender,red,93.7,True,True
+France,2500757,3766,102,Marcelo,Defender,red,49.3,True,True
+France,2500758,3804,215036,C. Yamber\u00e9,Defender,red,84.0,True,True
+France,2500761,3777,8268,B. Assou-Ekotto,Defender,second_yellow,51.1,True,True
+France,2500762,3771,14722,Luiz Gustavo,Midfielder,red,65.9,True,True
+France,2500765,3795,28866,K. Azamoum,Midfielder,red,33.0,True,True
+France,2500765,3782,134797,Hernani,Midfielder,red,83.4,True,True
+France,2500769,3774,25776,W. Khazri,Midfielder,second_yellow,65.5,True,True
+France,2500770,3776,70959,Edgar I\u00e9,Defender,red,90.6,True,True
+France,2500775,3789,26134,P. Gouano,Defender,second_yellow,94.0,True,True
+France,2500778,3767,40810,Neymar,Forward,second_yellow,86.2,True,True
+France,2500779,3777,14990,F. Diagne,Defender,red,69.0,True,True
+France,2500782,3779,29588,E. Seka,Defender,red,51.7,True,True
+France,2500783,3776,426702,H. Mendyl,Defender,red,84.5,True,True
+France,2500785,3795,28314,C. H\u00e9relle,Defender,red,68.1,True,True
+France,2500789,3789,26134,P. Gouano,Defender,second_yellow,57.2,True,True
+France,2500802,3775,8326,M. Balotelli,Forward,red,88.3,True,True
+France,2500804,3782,134951,L. Lacroix,Defender,red,46.5,True,True
+France,2500805,3779,215130,Nuno Da Costa,Forward,red,29.3,True,True
+France,2500810,3785,26314,L. Deaux,Midfielder,red,60.6,True,True
+France,2500814,3774,25562,M. Amalfitano,Midfielder,red,62.2,True,True
+France,2500815,3777,14990,F. Diagne,Defender,red,20.8,True,True
+France,2500822,3775,266286,Marlon,Defender,second_yellow,69.3,True,True
+France,2500823,3770,26276,N. Pallois,Defender,second_yellow,56.4,True,True
+France,2500835,3780,352986,K. Amian,Defender,red,78.6,True,True
+France,2500835,3775,15010,Dante,Defender,second_yellow,39.4,True,True
+France,2500845,3795,25937,F. Bellugou,Defender,red,45.0,True,True
+France,2500845,3785,340920,L. Blas,Midfielder,second_yellow,61.0,True,True
+France,2500849,3804,120717,O. Haddadi,Defender,red,9.9,True,True
+France,2500850,3782,396616,R. Pierre-Gabriel,Defender,red,50.2,True,True
+France,2500860,3770,229697,Y. Bammou,Forward,second_yellow,64.2,True,True
+France,2500862,3767,231138,P. Kimpembe,Defender,second_yellow,88.2,True,True
+France,2500862,3774,25826,B. Andr\u00e9,Midfielder,second_yellow,62.8,True,True
+France,2500863,3782,25845,S. Ruffier,Goalkeeper,red,52.6,True,True
+France,2500867,3804,76201,\u00c1. Lang,Defender,second_yellow,91.6,True,True
+France,2500869,3782,54819,A. S\u00f8derlund,Forward,red,21.1,True,True
+France,2500876,3776,286917,F. Tour\u00e9,Defender,red,49.3,True,True
+France,2500876,3783,25384,R. Vercoutre,Goalkeeper,red,43.8,True,True
+France,2500877,3804,25524,P. Djilobodji,Defender,red,92.1,True,True
+France,2500878,3799,209209,F. Tait,Midfielder,second_yellow,83.2,True,True
+France,2500880,3770,270866,Diego Carlos,Defender,second_yellow,90.3,True,True
+France,2500888,3772,26332,P. Baysse,Defender,red,87.0,True,True
+France,2500892,3782,134797,Hernani,Midfielder,second_yellow,84.2,True,True
+France,2500898,3767,3334,Dani Alves,Defender,red,56.7,True,True
+France,2500899,3777,37896,E. Kawashima,Goalkeeper,red,49.2,True,True
+France,2500900,3780,25860,M. Gradel,Forward,red,40.5,True,True
+France,2500903,3799,26539,P. Oniangu\u00e9,Midfielder,second_yellow,38.2,True,True
+France,2500907,3772,295569,Ot\u00e1vio,Midfielder,second_yellow,75.3,True,True
+France,2500912,3775,277629,P. Lees Melou,Midfielder,red,36.8,True,True
+France,2500915,3795,29291,J. Giraudon,Defender,red,2.2,True,True
+France,2500920,19830,256480,B. Keita,Forward,second_yellow,43.9,True,True
+France,2500936,3789,28948,G. Fofana,Midfielder,red,75.2,True,True
+France,2500953,3795,393284,C. Traor\u00e9,Defender,red,93.5,True,True
+France,2500959,3770,26276,N. Pallois,Defender,second_yellow,95.5,True,True
+France,2500960,3777,25919,J. Palmieri,Defender,red,42.0,True,True
+France,2500987,3804,215036,C. Yamber\u00e9,Defender,red,90.9,True,True
+France,2500992,3767,25439,T. Motta,Midfielder,red,13.9,True,True
+France,2500994,3777,366563,V. Selimovic,Defender,second_yellow,76.1,True,True
+France,2500994,3779,209095,A. N'Dour,Defender,second_yellow,62.5,True,True
+France,2500998,3776,41056,Thiago Mendes,Midfielder,second_yellow,62.2,True,True
+France,2501004,3767,231138,P. Kimpembe,Defender,second_yellow,40.3,True,True
+France,2501019,19830,263766,Jemerson,Defender,red,20.0,True,True
+France,2501022,3770,25605,E. Sala,Forward,second_yellow,45.3,True,True
+France,2501030,3789,26134,P. Gouano,Defender,red,90.5,True,True
+France,2501030,19830,276978,A. Diakhaby,Forward,red,89.9,True,True
+France,2501033,3774,325781,J. Lea Siliki,Midfielder,second_yellow,69.8,True,True
+France,2501037,3783,26528,R. Genevois,Defender,red,76.0,True,True
+France,2501045,3780,49919,F. Moubandje,Defender,second_yellow,92.2,True,True
+France,2501049,3771,25552,S. Mandanda,Goalkeeper,red,65.8,True,True
+France,2501051,19830,28117,R. Ghezzal,Midfielder,red,94.2,True,True
+France,2501053,3783,25859,I. Diomand\u00e9,Midfielder,red,53.8,True,True
+France,2501059,3789,25492,T. Monconduit,Midfielder,red,54.3,True,True
+Germany,2516749,2453,15430,N. H\u00f6fler,Midfielder,second_yellow,80.4,True,True
+Germany,2516750,2450,15449,M. Mavraj,Defender,second_yellow,58.4,True,True
+Germany,2516759,2453,25871,Y. Ravet,Midfielder,red,26.4,True,True
+Germany,2516768,2975,289711,N. Ke\u00efta,Midfielder,red,81.4,True,True
+Germany,2516790,2457,14762,V. Ibi\u0161evi\u0107,Forward,red,88.9,True,True
+Germany,2516798,2462,26021,S. Falette,Defender,red,63.4,True,True
+Germany,2516801,2451,25514,P. Ntep,Midfielder,second_yellow,90.4,True,True
+Germany,2516803,2975,65027,S. Ilsanker,Midfielder,second_yellow,55.1,True,True
+Germany,2516803,2447,14687,S. Papastathopoulos,Defender,red,46.6,True,True
+Germany,2516805,2457,94650,G. Haraguchi,Midfielder,red,43.7,True,True
+Germany,2516818,2450,241966,G. Jung,Defender,red,37.5,True,True
+Germany,2516820,2975,15069,W. Orban,Defender,red,10.9,True,True
+Germany,2516827,2447,397028,D. Zagadou,Defender,red,58.2,True,True
+Germany,2516828,2453,344864,C. S\u00f6y\u00fcnc\u00fc,Defender,red,9.2,True,True
+Germany,2516836,2445,356908,D. Burnic,Midfielder,second_yellow,12.1,True,True
+Germany,2516843,2446,258253,B. Henrichs,Defender,red,51.5,True,True
+Germany,2516844,2460,21469,G. Donati,Defender,red,70.3,True,True
+Germany,2516847,2447,25867,P. Aubameyang,Forward,second_yellow,71.1,True,True
+Germany,2516853,2451,14938,M. Arnold,Midfielder,red,7.7,True,True
+Germany,2516861,2463,94831,Y. \u014csako,Forward,second_yellow,92.5,True,True
+Germany,2516862,2446,40657,Wendell,Defender,red,38.0,True,True
+Germany,2516882,2975,352988,D. Upamecano,Defender,second_yellow,91.0,True,True
+Germany,2516884,2457,275121,J. Torunarigha,Defender,red,6.4,True,True
+Germany,2516909,2451,285727,L. Dimata,Forward,second_yellow,66.6,True,True
+Germany,2516923,2449,20932,M. Nastasi\u0107,Defender,second_yellow,77.2,True,True
+Germany,2516925,2450,14857,K. Papadopoulos,Defender,red,93.0,True,True
+Germany,2516951,2446,165425,D. Kohr,Midfielder,second_yellow,37.2,True,True
+Germany,2516962,2460,16443,L. Balogun,Defender,second_yellow,60.2,True,True
+Germany,2516963,2451,343685,William,Defender,second_yellow,90.2,True,True
+Germany,2516975,2446,86489,L. Alario,Forward,red,30.7,True,True
+Germany,2516984,2451,25861,J. Guilavogui,Midfielder,second_yellow,90.3,True,True
+Germany,2516986,2453,14734,N. Petersen,Forward,second_yellow,64.9,True,True
+Germany,2516993,2460,21469,G. Donati,Defender,second_yellow,92.1,True,True
+Germany,2517007,2451,337682,F. Uduokhai,Defender,second_yellow,85.2,True,True
+Germany,2517007,2481,15782,J. Mor\u00e1vek,Midfielder,second_yellow,53.1,True,True
+Germany,2517010,2975,51132,E. Forsberg,Midfielder,red,46.8,True,True
+Germany,2517013,2462,14929,M. Hasebe,Midfielder,red,78.4,True,True
+Germany,2517015,2453,344864,C. S\u00f6y\u00fcnc\u00fc,Defender,second_yellow,70.4,True,True
+Germany,2517020,2481,15695,M. Heller,Midfielder,red,89.2,True,True
+Germany,2517023,2449,144766,N. Bentaleb,Midfielder,red,11.7,True,True
+Germany,2517025,2975,289711,N. Ke\u00efta,Midfielder,second_yellow,94.2,True,True
+Germany,2517035,2445,413737,S. Ascac\u00edbar,Midfielder,second_yellow,64.8,True,True
+Germany,2517042,2450,15232,B. Wood,Forward,second_yellow,70.2,True,True
+Italy,2575961,3197,21528,F. Ceccherini,Defender,red,2.2,True,True
+Italy,2575962,3187,21001,E. Hysaj,Defender,red,81.2,True,True
+Italy,2575986,3162,21350,M. Parolo,Midfielder,second_yellow,92.2,True,True
+Italy,2575988,3193,20749,A. Bertolacci,Midfielder,red,32.3,True,True
+Italy,2575988,3163,388398,G. Pezzella,Defender,red,78.1,True,True
+Italy,2575995,3194,26373,S. Souprayen,Defender,second_yellow,65.0,True,True
+Italy,2576005,3176,69400,M. Badelj,Midfielder,second_yellow,63.8,True,True
+Italy,2576009,3173,22732,F. Pisacane,Defender,second_yellow,82.1,True,True
+Italy,2576013,3193,349102,S. Omeonga,Midfielder,red,89.9,True,True
+Italy,2576013,3193,9080,A. Taarabt,Midfielder,red,92.8,True,True
+Italy,2576014,3185,21507,D. Baselli,Midfielder,second_yellow,23.7,True,True
+Italy,2576017,3315,22162,F. Magnanelli,Midfielder,second_yellow,79.1,True,True
+Italy,2576024,3157,15524,H. \u00c7alhano\u011flu,Midfielder,second_yellow,79.3,True,True
+Italy,2576027,3194,86309,B. Zuculini,Midfielder,second_yellow,96.9,True,True
+Italy,2576028,3164,20816,\u00c9. Barreto,Midfielder,second_yellow,39.4,True,True
+Italy,2576033,3219,21872,L. Antei,Defender,red,36.5,True,True
+Italy,2576039,3166,125286,G. Gonz\u00e1lez,Defender,second_yellow,79.7,True,True
+Italy,2576041,3194,86309,B. Zuculini,Midfielder,second_yellow,39.0,True,True
+Italy,2576043,3157,20459,L. Bonucci,Defender,red,21.7,True,True
+Italy,2576046,3315,302798,F. Cassata,Midfielder,red,88.9,True,True
+Italy,2576048,3159,14943,M. Mand\u017euki\u0107,Forward,second_yellow,25.4,True,True
+Italy,2576053,3185,300373,A. Barreca,Defender,red,72.6,True,True
+Italy,2576069,3172,49991,R. Freuler,Midfielder,red,66.8,True,True
+Italy,2576079,3219,24838,G. Letizia,Defender,second_yellow,66.2,True,True
+Italy,2576086,3204,93341,M. Oikonomou,Defender,second_yellow,90.8,True,True
+Italy,2576087,3165,21564,I. Radovanovi\u0107,Midfielder,red,87.2,True,True
+Italy,2576088,3163,20540,A. Bizzarri,Goalkeeper,red,95.9,True,True
+Italy,2576090,3166,92908,V. Torosidis,Defender,second_yellow,46.6,True,True
+Italy,2576093,3158,20438,D. De Rossi,Midfielder,red,66.5,True,True
+Italy,2576097,3194,25878,T. Heurtaux,Defender,second_yellow,65.9,True,True
+Italy,2576099,3157,146588,A. Romagnoli,Defender,second_yellow,74.4,True,True
+Italy,2576106,3204,20928,Felipe,Defender,red,8.3,True,True
+Italy,2576113,3162,21384,C. Immobile,Forward,red,45.7,True,True
+Italy,2576124,3157,11063,Suso,Forward,red,90.3,True,True
+Italy,2576129,3173,116171,Jo\u00e3o Pedro,Midfielder,red,92.7,True,True
+Italy,2576130,3166,20529,A. Poli,Midfielder,second_yellow,80.1,True,True
+Italy,2576135,3187,22107,M\u00e1rio Rui,Defender,second_yellow,76.0,True,True
+Italy,2576139,3173,402898,S. Miangue,Defender,second_yellow,94.6,True,True
+Italy,2576149,3172,625,M. de Roon,Midfielder,second_yellow,44.1,True,True
+Italy,2576156,3164,14904,J. Sala,Defender,red,81.9,True,True
+Italy,2576161,3194,86309,B. Zuculini,Midfielder,red,60.7,True,True
+Italy,2576164,3173,286223,N. Barella,Midfielder,second_yellow,87.8,True,True
+Italy,2576164,3157,14922,R. Rodr\u00edguez,Defender,second_yellow,79.8,True,True
+Italy,2576169,3315,246059,E. Goldaniga,Defender,second_yellow,96.0,True,True
+Italy,2576170,3219,22552,V. Belec,Goalkeeper,red,32.5,True,True
+Italy,2576172,3173,22732,F. Pisacane,Defender,red,46.0,True,True
+Italy,2576175,3165,278813,S. Bastien,Midfielder,second_yellow,36.2,True,True
+Italy,2576175,3165,21607,F. Cacciatore,Defender,red,60.9,True,True
+Italy,2576178,3163,248950,Samir,Defender,red,63.7,True,True
+Italy,2576183,3157,257028,D. Calabria,Defender,second_yellow,67.5,True,True
+Italy,2576185,3158,328333,L. Pellegrini,Midfielder,red,50.6,True,True
+Italy,2576188,3185,20812,A. Acquah,Midfielder,second_yellow,72.4,True,True
+Italy,2576191,3166,22377,I. M'baye,Defender,second_yellow,67.3,True,True
+Italy,2576191,3166,232822,A. Masina,Defender,red,91.1,True,True
+Italy,2576201,3176,424241,N. Milenkovi\u0107,Defender,second_yellow,84.0,True,True
+Italy,2576207,3315,246059,E. Goldaniga,Defender,second_yellow,85.6,True,True
+Italy,2576209,3172,346913,G. Mancini,Defender,second_yellow,78.2,True,True
+Italy,2576210,3219,22695,N. Viola,Midfielder,second_yellow,80.0,True,True
+Italy,2576213,3162,228928,A. Maru\u0161i\u0107,Midfielder,red,61.3,True,True
+Italy,2576213,3315,209400,D. Berardi,Forward,red,52.7,True,True
+Italy,2576219,3204,146590,F. Mattiello,Defender,second_yellow,92.1,True,True
+Italy,2576219,3166,125286,G. Gonz\u00e1lez,Defender,red,9.6,True,True
+Italy,2576228,3315,22162,F. Magnanelli,Midfielder,second_yellow,83.2,True,True
+Italy,2576228,3315,417231,C. Adjapong,Defender,red,26.6,True,True
+Italy,2576249,3219,20632,C. Puggioni,Goalkeeper,red,6.8,True,True
+Italy,2576250,3197,21370,M. Capuano,Defender,second_yellow,56.7,True,True
+Italy,2576251,3194,21298,Nicolas,Goalkeeper,red,89.7,True,True
+Italy,2576256,3204,263432,F. Vicari,Defender,red,24.2,True,True
+Italy,2576274,3162,20550,\u015e. Radu,Defender,second_yellow,78.7,True,True
+Italy,2576277,3165,215869,M. Bani,Defender,red,87.1,True,True
+Italy,2576285,3176,23705,M. Sportiello,Goalkeeper,red,6.1,True,True
+Italy,2576285,3162,346908,A. Murgia,Midfielder,red,13.5,True,True
+Italy,2576286,3185,20927,L. De Silvestri,Defender,red,92.6,True,True
+Italy,2576289,3219,25601,C. Diabat\u00e9,Forward,second_yellow,79.1,True,True
+Italy,2576292,3176,26000,B. Dabo,Midfielder,second_yellow,29.5,True,True
+Italy,2576299,3173,20850,L. Cigarini,Midfielder,second_yellow,76.9,True,True
+Italy,2576300,3158,20518,Juan Jesus,Defender,red,55.1,True,True
+Italy,2576302,3161,116349,M. Vecino,Midfielder,red,14.7,True,True
+Italy,2576305,3187,25726,K. Koulibaly,Defender,red,5.4,True,True
+Italy,2576308,3219,256478,D. Cataldi,Midfielder,second_yellow,56.1,True,True
+Italy,2576313,3193,21177,G. Pandev,Forward,red,70.6,True,True
+Italy,2576313,3193,38532,E. Zukanovi\u0107,Defender,red,82.7,True,True
+Italy,2576315,3163,134508,S. Fofana,Midfielder,red,46.8,True,True
+Italy,2576319,3176,25541,J. Veretout,Midfielder,red,94.7,True,True
+Italy,2576322,3158,20879,R. Nainggolan,Midfielder,second_yellow,67.5,True,True
+Italy,2576324,3157,20943,R. Montolivo,Midfielder,red,74.4,True,True
+Italy,2576324,3172,41034,Rafael Tol\u00f3i,Defender,second_yellow,63.3,True,True
+Italy,2576335,3162,4792,Patric,Defender,red,92.4,True,True
+Italy,2576335,3162,20561,S. Luli\u0107,Midfielder,second_yellow,78.3,True,True
+Italy,2576337,3164,21376,G. Caprari,Forward,second_yellow,31.8,True,True
+Italy,2576338,3185,101742,C. Ansaldi,Defender,second_yellow,82.6,True,True
+Spain,2565550,698,278383,\u00c1lvaro Jim\u00e9nez,Midfielder,second_yellow,65.7,True,True
+Spain,2565551,679,3682,A. Griezmann,Forward,second_yellow,65.7,True,True
+Spain,2565552,680,3280,\u00c9. Banega,Midfielder,red,83.1,True,True
+Spain,2565555,675,3306,Sergio Ramos,Defender,second_yellow,90.9,True,True
+Spain,2565556,714,234527,A. Halilovi\u0107,Midfielder,red,33.0,True,True
+Spain,2565561,695,225089,Jos\u00e9 Luis Morales,Midfielder,second_yellow,75.5,True,True
+Spain,2565567,701,247207,Joan Jord\u00e1n,Midfielder,second_yellow,90.9,True,True
+Spain,2565571,675,3310,Marcelo,Defender,red,88.0,True,True
+Spain,2565591,687,225996,Diego Llorente,Defender,red,87.1,True,True
+Spain,2565599,683,14757,Z. Kuzmanovi\u0107,Midfielder,second_yellow,52.9,True,True
+Spain,2565607,674,25623,G. Kondogbia,Midfielder,second_yellow,78.9,True,True
+Spain,2565607,687,395114,Zubeld\u00eda,Midfielder,second_yellow,67.4,True,True
+Spain,2565624,683,3568,Recio,Midfielder,second_yellow,80.2,True,True
+Spain,2565627,692,3822,Rub\u00e9n Blanco,Goalkeeper,red,51.1,True,True
+Spain,2565636,687,3676,Illarramendi,Midfielder,second_yellow,91.2,True,True
+Spain,2565651,691,279533,Mario Hermoso,Defender,second_yellow,38.7,True,True
+Spain,2565659,684,26307,A. Mandi,Defender,red,54.5,True,True
+Spain,2565670,682,3277,V\u00edctor Ru\u00edz,Defender,second_yellow,76.8,True,True
+Spain,2565675,687,278289,Odriozola,Defender,second_yellow,92.5,True,True
+Spain,2565677,701,385273,Charles,Forward,red,82.5,True,True
+Spain,2565677,696,38436,C. Santos,Forward,second_yellow,44.1,True,True
+Spain,2565682,684,3788,Jordi Amat,Defender,second_yellow,91.7,True,True
+Spain,2565684,698,286448,M. Arambarri,Midfielder,second_yellow,24.6,True,True
+Spain,2565687,675,3306,Sergio Ramos,Defender,second_yellow,85.6,True,True
+Spain,2565692,682,412897,Dani Raba,Midfielder,red,59.7,True,True
+Spain,2565702,683,3705,Adri\u00e1n,Midfielder,red,60.8,True,True
+Spain,2565708,712,32968,N. Amrabat,Forward,second_yellow,67.0,True,True
+Spain,2565708,695,3470,Campa\u00f1a,Midfielder,second_yellow,93.1,True,True
+Spain,2565710,682,3542,Trigueros,Midfielder,second_yellow,82.2,True,True
+Spain,2565710,674,22202,S. Zaza,Forward,second_yellow,58.7,True,True
+Spain,2565711,675,4501,Daniel Carvajal,Defender,red,62.6,True,True
+Spain,2565713,684,3788,Jordi Amat,Defender,red,33.8,True,True
+Spain,2565727,679,4338,Diego Costa,Forward,second_yellow,67.8,True,True
+Spain,2565729,696,225022,Rub\u00e9n Duarte,Defender,second_yellow,82.8,True,True
+Spain,2565741,683,14757,Z. Kuzmanovi\u0107,Midfielder,second_yellow,91.6,True,True
+Spain,2565744,674,211853,R\u00faben Vezo,Defender,second_yellow,86.7,True,True
+Spain,2565744,674,41363,Gabriel,Defender,second_yellow,51.4,True,True
+Spain,2565746,696,208694,Rodrigo Ely,Defender,red,86.7,True,True
+Spain,2565748,677,51004,C. Borges,Midfielder,second_yellow,33.6,True,True
+Spain,2565753,683,3645,Chory Castro,Midfielder,second_yellow,77.1,True,True
+Spain,2565763,682,20393,D. Bonera,Defender,red,30.0,True,True
+Spain,2565768,712,93003,D. Siovas,Defender,second_yellow,83.8,True,True
+Spain,2565781,701,3843,F. Orellana,Midfielder,second_yellow,65.9,True,True
+Spain,2565782,683,7857,Miquel,Defender,red,83.0,True,True
+Spain,2565788,683,447821,Y. En-Nesyri,Forward,second_yellow,83.0,True,True
+Spain,2565798,695,213124,Chema,Defender,red,28.8,True,True
+Spain,2565798,696,278278,Munir,Forward,second_yellow,76.6,True,True
+Spain,2565810,677,105587,M. Koval,Goalkeeper,red,38.7,True,True
+Spain,2565812,698,25577,L. R\u00e9my,Forward,second_yellow,46.4,True,True
+Spain,2565820,683,275293,Samu Garc\u00eda,Midfielder,red,29.3,True,True
+Spain,2565821,714,3970,G\u00e1lvez,Defender,red,90.2,True,True
+Spain,2565825,695,278316,Koke,Goalkeeper,red,82.0,True,True
+Spain,2565831,680,4015,Pablo Sarabia,Midfielder,second_yellow,83.6,True,True
+Spain,2565832,679,4375,Vitolo,Midfielder,red,92.6,True,True
+Spain,2565848,682,3695,\u00c1lvaro Gonz\u00e1lez,Defender,second_yellow,89.4,True,True
+Spain,2565855,695,3460,Coke,Defender,second_yellow,85.1,True,True
+Spain,2565855,695,8213,Rub\u00e9n Rochina,Midfielder,red,92.5,True,True
+Spain,2565862,698,20406,M. Flamini,Midfielder,second_yellow,60.7,True,True
+Spain,2565866,680,25795,W. Ben Yedder,Forward,second_yellow,61.1,True,True
+Spain,2565866,682,3534,Jaume Costa,Defender,second_yellow,75.0,True,True
+Spain,2565874,676,3347,Sergi Roberto,Defender,red,70.2,True,True
+Spain,2565875,674,3286,Dani Parejo,Midfielder,red,85.2,True,True
+Spain,2565877,714,4238,M\u00edchel,Defender,second_yellow,84.4,True,True
+Spain,2565891,712,43051,Gabriel,Midfielder,red,92.4,True,True
+Spain,2565892,698,3974,D. Su\u00e1rez,Defender,red,42.7,True,True
+Spain,2565894,687,3677,Rub\u00e9n Pardo,Midfielder,red,84.8,True,True
+Spain,2565896,679,254408,\u00c1. Correa,Forward,second_yellow,94.3,True,True
+Spain,2565900,712,6281,Zald\u00faa,Defender,red,57.2,True,True
+Spain,2565907,676,3347,Sergi Roberto,Defender,red,47.1,True,True
+Spain,2565925,679,279545,L. Hern\u00e1ndez,Defender,second_yellow,62.5,True,True
+Spain,2565926,712,169002,Diego Rico,Defender,red,23.1,True,True
+World_Cup,2057958,14358,101825,I. Smolnikov,Defender,second_yellow,35.5,True,True
+World_Cup,2057986,3148,14716,J. Boateng,Defender,second_yellow,80.9,True,True
+World_Cup,2057997,12430,26518,C. S\u00e1nchez,Midfielder,red,2.9,True,True
+World_Cup,2058008,6697,49977,M. Lang,Defender,red,92.8,True,True

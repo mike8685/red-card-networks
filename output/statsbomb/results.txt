@@ -1,0 +1,60 @@
+first sendings-off: 352; outfield: 336; >=10 min left: 239; analysis sample: 228
+
+Average effect of a sending-off (minutes-weighted): {'attack_change': -0.395, 'defence_change': 0.542, 'net_change': -0.937, 'shots_change': -4.095, 'passes_change_pct': -0.338}
+expected npxG for/90 at 11v11: 1.04  after the card: 0.646
+hub vs star correlation in sample: -0.015  hub vs flow: 0.658
+
+=== Head-to-head: hub and star in the same model (coef per 1 SD) ===
+attack_change      hub +0.002 [-0.115,+0.119] p=0.973 | star +0.117 [-0.125,+0.359] p=0.343 | R2=0.058
+defence_change     hub -0.103 [-0.263,+0.056] p=0.205 | star -0.031 [-0.281,+0.220] p=0.810 | R2=0.042
+net_change         hub +0.105 [-0.096,+0.306] p=0.304 | star +0.148 [-0.224,+0.520] p=0.436 | R2=0.066
+shots_change       hub -0.683 [-1.376,+0.010] p=0.053 | star +0.850 [-0.050,+1.750] p=0.064 | R2=0.071
+passes_change_pct  hub -0.019 [-0.051,+0.013] p=0.251 | star +0.017 [-0.029,+0.063] p=0.462 | R2=0.203
+
+=== One measure at a time (attack_change / net_change / passes_change_pct) ===
+hub              | attack +0.011 (p=0.860) | net_ch +0.116 (p=0.232) | passes -0.018 (p=0.273)
+flow             | attack +0.055 (p=0.477) | net_ch +0.248 (p=0.022) | passes -0.007 (p=0.690)
+star             | attack +0.117 (p=0.344) | net_ch +0.163 (p=0.377) | passes +0.014 (p=0.531)
+x_pass_share_z   | attack +0.040 (p=0.513) | net_ch +0.161 (p=0.094) | passes -0.028 (p=0.101)
+x_betweenness_z  | attack +0.000 (p=0.999) | net_ch +0.091 (p=0.362) | passes -0.010 (p=0.548)
+x_pagerank_z     | attack -0.008 (p=0.906) | net_ch +0.095 (p=0.385) | passes -0.016 (p=0.352)
+x_npxg90         | attack +0.039 (p=0.619) | net_ch +0.067 (p=0.599) | passes +0.013 (p=0.579)
+x_xa90           | attack +0.104 (p=0.272) | net_ch +0.135 (p=0.371) | passes +0.007 (p=0.702)
+
+=== Thirds of the sample (minutes-weighted mean change) ===
+hub   low   n= 76 attack -0.423 defence +0.595 net -1.018 passes -31.9%
+hub   mid   n= 76 attack -0.408 defence +0.699 net -1.107 passes -36.8%
+hub   high  n= 76 attack -0.347 defence +0.308 net -0.656 passes -33.0%
+star  low   n= 76 attack -0.345 defence +0.442 net -0.787 passes -30.8%
+star  mid   n= 76 attack -0.425 defence +0.677 net -1.103 passes -36.8%
+star  high  n= 76 attack -0.420 defence +0.529 net -0.950 passes -34.5%
+
+=== Checks ===
+permutation p (hub, attack_change): 0.9745
+permutation p (hub, passes_change_pct): 0.2934
+placebo team-mate hub -> attack_change: +0.043 p=0.510 (n=218)
+placebo team-mate hub -> passes_change_pct: -0.008 p=0.546 (n=218)
+card between min 15 and 80     n=196 attack: hub +0.022 (p=0.750) star +0.064 (p=0.506) | passes: hub -0.020 (p=0.339)
+only one sending-off in match  n=195 attack: hub -0.025 (p=0.676) star +0.121 (p=0.340) | passes: hub -0.014 (p=0.412)
+no penalty at the card         n=210 attack: hub +0.017 (p=0.795) star +0.119 (p=0.350) | passes: hub -0.020 (p=0.223)
+straight reds only             n= 98 attack: hub -0.067 (p=0.249) star +0.310 (p=0.059) | passes: hub -0.025 (p=0.298)
+second yellows only            n=130 attack: hub +0.075 (p=0.436) star -0.004 (p=0.972) | passes: hub -0.011 (p=0.633)
+>=20 min left                  n=168 attack: hub -0.043 (p=0.351) star +0.043 (p=0.588) | passes: hub -0.016 (p=0.406)
+starters only                  n=217 attack: hub +0.006 (p=0.908) star +0.023 (p=0.783) | passes: hub -0.017 (p=0.312)
+incl. goalkeepers n=242: hub +0.018 (p=0.787)
+unweighted OLS: hub +0.080 (p=0.454) star +0.235 (p=0.244)
+same-match centrality (card after min 20, n=202) -> attack_change: +0.069 (p=0.193)
+same-match centrality (card after min 20, n=202) -> passes_change_pct: +0.013 (p=0.446)
+season vs same-match hub correlation: 0.424
+hub slope by position (attack): {'hub': -0.067, 'hub:C(role)[T.Forward]': -0.024, 'hub:C(role)[T.Midfielder]': 0.248}
+
+High-hub sendings-off with >=25 min left: 44; team did better than expected after: 9
+Low-hub equivalents: 54; did better: 9
+  Roberto Antonio Correa Silva (Espanyol) | Espanyol - Granada, 1 - 1 | min 68 | net +5.36 npxG/90
+  Jorge Andújar Moreno (Sevilla) | Athletic Club - Sevilla, 3 - 1 | min 33 | net +2.14 npxG/90
+  Fernando Damián Tissone (Málaga) | Málaga - Granada, 2 - 2 | min 52 | net +1.18 npxG/90
+  Abdelaziz Barrada (Olympique de Marseille) | Olympique de Marseille - Gazélec Ajaccio, 1 - 1 | min 50 | net +1.02 npxG/90
+  Christophe Jallet (Lyon) | Lille - Lyon, 1 - 0 | min 59 | net +1.00 npxG/90
+  James Philip Milner (Liverpool) | Crystal Palace - Liverpool, 1 - 2 | min 61 | net +0.83 npxG/90
+  Antoine Devaux (Stade de Reims) | Stade de Reims - AS Monaco, 0 - 1 | min 68 | net +0.57 npxG/90
+  Thomas Mangani (Angers) | Angers - Lyon, 0 - 3 | min 14 | net +0.47 npxG/90

@@ -1,0 +1,19 @@
+headline (attack)                  n=199 hub +0.112 [+0.016,+0.208] p=0.022 | star -0.002 [-0.112,+0.109] p=0.977
++ expected levels                  n=199 hub +0.110 [+0.014,+0.206] p=0.025 | star -0.005 [-0.125,+0.115] p=0.929
+ratio outcome (post/expected)      n=199 hub +0.106 [+0.015,+0.198] p=0.023 | star +0.027 [-0.072,+0.127] p=0.592
+8 position groups                  n=199 hub +0.099 [-0.004,+0.202] p=0.060 | star +0.001 [-0.113,+0.115] p=0.989
+score state as categories          n=199 hub +0.101 [+0.004,+0.198] p=0.042 | star -0.008 [-0.117,+0.101] p=0.883
+competition fixed effects          n=199 hub +0.119 [+0.026,+0.212] p=0.012 | star -0.000 [-0.112,+0.112] p=0.996
+before/after same match (attack)   n=199 hub +0.026 [-0.099,+0.152] p=0.683 | star -0.069 [-0.226,+0.088] p=0.389
+trim top 2.5% outcomes             n=194 hub +0.095 [+0.010,+0.180] p=0.028 | star -0.001 [-0.111,+0.109] p=0.986
+actual goals /90                   n=199 hub +0.167 [-0.097,+0.431] p=0.215 | star +0.026 [-0.211,+0.263] p=0.831
+shots /90                          n=199 hub +0.283 [-0.412,+0.979] p=0.425 | star +0.255 [-0.614,+1.124] p=0.565
+  team was: draw                   n= 77 hub +0.001 [-0.150,+0.151] p=0.994 | star -0.093 [-0.247,+0.061] p=0.238
+  team was: lead                   n= 50 hub +0.177 [-0.026,+0.380] p=0.087 | star -0.015 [-0.172,+0.143] p=0.853
+  team was: trail                  n= 72 hub +0.145 [-0.101,+0.392] p=0.247 | star +0.041 [-0.164,+0.246] p=0.693
+NET (attack - defence)             n=199 hub +0.025 [-0.173,+0.223] p=0.805 | star +0.115 [-0.136,+0.365] p=0.371
+NET, 8 position groups             n=199 hub -0.009 [-0.227,+0.210] p=0.938 | star +0.135 [-0.100,+0.370] p=0.261
+NET, before/after same match       n=199 hub +0.030 [-0.189,+0.248] p=0.790 | star +0.179 [-0.125,+0.483] p=0.248
+DEFENCE (npxG against)             n=199 hub +0.087 [-0.075,+0.249] p=0.292 | star -0.116 [-0.341,+0.108] p=0.310
+rank correlation hub vs attack_change: rho=+0.152 p=0.032
+mean hub by position: {'Defender': 0.03, 'Forward': -1.15, 'Midfielder': 0.41}  mean star: {'Defender': -0.32, 'Forward': 1.58, 'Midfielder': -0.2}
